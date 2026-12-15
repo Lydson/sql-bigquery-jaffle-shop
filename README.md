@@ -4,11 +4,11 @@
 
 Prática de SQL no **Google BigQuery** usando o dataset [jaffle shop da dbt](https://github.com/dbt-labs/jaffle-shop), uma rede fictícia de lanchonetes com lojas, clientes, pedidos, produtos e insumos (2024–2025).
 
-Cada exercício parte de uma **pergunta de negócio** — do tipo que um analista de operações ou de finanças recebe no dia a dia — e é resolvido com uma query escrita por mim e depois revisada.
+Cada exercício parte de uma **pergunta de negócio** — do tipo que um analista de operações ou de finanças recebe no dia a dia — e é resolvido com uma query escrita por mim e depois revisada com ajuda do Claude.
 
 ## Objetivo
 
-Construir uma base sólida de SQL, pronta para entrevistas, rumo a uma vaga de analista de dados e finanças, com foco nos temas que mais pesam em análises reais:
+Construir uma base sólida de SQL focada em análise de dados e finanças, com temas que mais pesam em análises reais:
 
 1. `CASE` e agregação condicional
 2. `JOIN`s (incluindo os casos de borda do `LEFT JOIN` e duplicação de linhas)
@@ -62,7 +62,7 @@ Cada arquivo `.sql` traz a pergunta de negócio, a query final, o resultado e o 
 | 05 – Funções de janela | 0 / 7 | ⚪ Não iniciado |
 | 06 – Projeto final | 0 / 1 | ⚪ Não iniciado |
 
-## Principais aprendizados
+## Principais aprendizados até o momento
 
 - O `CASE` é avaliado de cima para baixo; a primeira condição verdadeira vence.
 - Um alias criado no `SELECT` não pode ser usado em outra coluna do mesmo `SELECT`.
