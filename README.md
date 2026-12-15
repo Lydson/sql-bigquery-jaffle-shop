@@ -55,7 +55,7 @@ Cada arquivo `.sql` traz a pergunta de negócio, a query final, o resultado e o 
 
 | Módulo | Exercícios | Status |
 |---|---|---|
-| 01 – CASE | 1 / 5 | 🟡 Em andamento |
+| 01 – CASE | 2 / 5 | 🟡 Em andamento |
 | 02 – JOINs | 0 / 5 | ⚪ Não iniciado |
 | 03 – Subconsultas | 0 / 5 | ⚪ Não iniciado |
 | 04 – CTEs | 0 / 5 | ⚪ Não iniciado |
@@ -68,6 +68,9 @@ Cada arquivo `.sql` traz a pergunta de negócio, a query final, o resultado e o 
 - Um alias criado no `SELECT` não pode ser usado em outra coluna do mesmo `SELECT`.
 - `LIMIT` não reduz o custo no BigQuery — a cobrança é pelas colunas lidas, não pelas linhas retornadas.
 - Sem `ORDER BY`, a ordem das linhas nunca é garantida.
+- `COUNTIF(condição)` funciona como o CONT.SE do Sheets e, com `GROUP BY`, transforma linhas em colunas.
+- Em SQL, `1000 <= x < 2500` não funciona: use `x >= 1000 AND x < 2500`.
+- `SAFE_DIVIDE(a, b)` substitui `a / b` e devolve `NULL` em vez de erro quando `b = 0`.
 
 ---
 
