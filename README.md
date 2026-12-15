@@ -1,4 +1,4 @@
-# Prática de SQL – BigQuery
+# Prática de SQL – BigQuery - Jaffle Shop
 
 <!-- made by lydson -->
 
