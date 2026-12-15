@@ -39,7 +39,7 @@ Dataset `jaffle_shop_raw` no BigQuery (sandbox).
 ## Estrutura
 
 ```
-pratica-sql-bigquery/
+sql-bigquery-jaffle-shop/
 ├── README.md
 ├── 01_case/
 ├── 02_joins/
@@ -55,7 +55,7 @@ Cada arquivo `.sql` traz a pergunta de negócio, a query final, o resultado e o 
 
 | Módulo | Exercícios | Status |
 |---|---|---|
-| 01 – CASE | 2 / 5 | 🟡 Em andamento |
+| 01 – CASE | 3 / 5 | 🟡 Em andamento |
 | 02 – JOINs | 0 / 5 | ⚪ Não iniciado |
 | 03 – Subconsultas | 0 / 5 | ⚪ Não iniciado |
 | 04 – CTEs | 0 / 5 | ⚪ Não iniciado |
@@ -71,6 +71,7 @@ Cada arquivo `.sql` traz a pergunta de negócio, a query final, o resultado e o 
 - `COUNTIF(condição)` funciona como o CONT.SE do Sheets e, com `GROUP BY`, transforma linhas em colunas.
 - Em SQL, `1000 <= x < 2500` não funciona: use `x >= 1000 AND x < 2500`.
 - `SAFE_DIVIDE(a, b)` substitui `a / b` e devolve `NULL` em vez de erro quando `b = 0`.
+- `WHERE` filtra linhas antes do agrupamento; `HAVING` filtra grupos depois (com `count`, `sum`...).
 
 ---
 
