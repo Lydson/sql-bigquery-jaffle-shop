@@ -55,7 +55,7 @@ Cada arquivo `.sql` traz a pergunta de negócio, a query final, o resultado e o 
 
 | Módulo | Exercícios | Status |
 |---|---|---|
-| 01 – CASE | 3 / 5 | 🟡 Em andamento |
+| 01 – CASE | 4 / 5 | 🟡 Em andamento |
 | 02 – JOINs | 0 / 5 | ⚪ Não iniciado |
 | 03 – Subconsultas | 0 / 5 | ⚪ Não iniciado |
 | 04 – CTEs | 0 / 5 | ⚪ Não iniciado |
@@ -72,6 +72,8 @@ Cada arquivo `.sql` traz a pergunta de negócio, a query final, o resultado e o 
 - Em SQL, `1000 <= x < 2500` não funciona: use `x >= 1000 AND x < 2500`.
 - `SAFE_DIVIDE(a, b)` substitui `a / b` e devolve `NULL` em vez de erro quando `b = 0`.
 - `WHERE` filtra linhas antes do agrupamento; `HAVING` filtra grupos depois (com `count`, `sum`...).
+- O BigQuery não tem `SUMIF`: use `sum(case when ... then valor else 0 end)`, o SOMASE do SQL.
+- Duas colunas que deveriam ser diferentes saindo iguais (ou um % de 100%) costuma ser erro de unidade (centavos!).
 
 ---
 
