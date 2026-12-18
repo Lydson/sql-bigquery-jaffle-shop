@@ -12,10 +12,10 @@ Construir uma base sólida de SQL focada em análise de dados e finanças, com t
 
 1. `CASE` e agregação condicional
 2. `JOIN`s (incluindo os casos de borda do `LEFT JOIN` e duplicação de linhas)
-3. Subconsultas
+3. Subqueries
 4. CTEs
-5. Funções de janela (window functions)
-6. Projeto final: DRE mensal por loja e retenção de clientes
+5. Window functions
+6. Capstone: DRE mensal por loja e retenção de clientes
 
 ## Dataset
 
@@ -43,10 +43,10 @@ sql-bigquery-jaffle-shop/
 ├── README.md
 ├── 01_case/
 ├── 02_joins/
-├── 03_subconsultas/
+├── 03_subqueries/
 ├── 04_ctes/
-├── 05_funcoes_de_janela/
-└── 06_projeto_final/
+├── 05_window_functions/
+└── 06_capstone/
 ```
 
 Cada arquivo `.sql` traz a pergunta de negócio, a query final, o resultado e o que aprendi.
@@ -57,10 +57,10 @@ Cada arquivo `.sql` traz a pergunta de negócio, a query final, o resultado e o 
 |---|---|---|
 | 01 – CASE | 4 / 5 | 🟡 Em andamento |
 | 02 – JOINs | 0 / 5 | ⚪ Não iniciado |
-| 03 – Subconsultas | 0 / 5 | ⚪ Não iniciado |
+| 03 – Subqueries | 0 / 5 | ⚪ Não iniciado |
 | 04 – CTEs | 0 / 5 | ⚪ Não iniciado |
-| 05 – Funções de janela | 0 / 7 | ⚪ Não iniciado |
-| 06 – Projeto final | 0 / 1 | ⚪ Não iniciado |
+| 05 – Window functions | 0 / 7 | ⚪ Não iniciado |
+| 06 – Capstone | 0 / 1 | ⚪ Não iniciado |
 
 ## Principais aprendizados até o momento
 
