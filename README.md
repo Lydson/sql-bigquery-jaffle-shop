@@ -56,7 +56,7 @@ Cada arquivo `.sql` traz a pergunta de negócio, a query final, o resultado e o 
 | Módulo | Exercícios | Status |
 |---|---|---|
 | 01 – CASE | 5 / 5 | ✅ Concluído |
-| 02 – JOINs | 0 / 5 | ⚪ Não iniciado |
+| 02 – JOINs | 1 / 5 | 🟡 Em andamento |
 | 03 – Subqueries | 0 / 5 | ⚪ Não iniciado |
 | 04 – CTEs | 0 / 5 | ⚪ Não iniciado |
 | 05 – Window functions | 0 / 7 | ⚪ Não iniciado |
