@@ -55,7 +55,7 @@ Cada arquivo `.sql` traz a pergunta de negócio, a query final, o resultado e o 
 
 | Módulo | Exercícios | Status |
 |---|---|---|
-| 01 – CASE | 4 / 5 | 🟡 Em andamento |
+| 01 – CASE | 5 / 5 | ✅ Concluído |
 | 02 – JOINs | 0 / 5 | ⚪ Não iniciado |
 | 03 – Subqueries | 0 / 5 | ⚪ Não iniciado |
 | 04 – CTEs | 0 / 5 | ⚪ Não iniciado |
@@ -74,6 +74,7 @@ Cada arquivo `.sql` traz a pergunta de negócio, a query final, o resultado e o 
 - `WHERE` filtra linhas antes do agrupamento; `HAVING` filtra grupos depois (com `count`, `sum`...).
 - O BigQuery não tem `SUMIF`: use `sum(case when ... then valor else 0 end)`, o SOMASE do SQL.
 - Duas colunas que deveriam ser diferentes saindo iguais (ou um % de 100%) costuma ser erro de unidade (centavos!).
+- Numa query com `GROUP BY`, toda coluna precisa estar no `GROUP BY` ou dentro de uma agregação (`sum`, `count`, `avg`...).
 
 ---
 
