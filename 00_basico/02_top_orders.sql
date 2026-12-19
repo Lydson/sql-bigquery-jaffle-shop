@@ -21,7 +21,7 @@ select
   count(*) as violating_orders
 from `jaffle_shop_raw.raw_orders`
 where order_total != (subtotal + tax_paid);
--- resultado: ___ (preencher; esperado 0)
+-- resultado: 0
 
 -- 1b) Quantos pedidos têm algum dos 3 valores nulo?
 -- Importante: se houvesse NULL, a comparação da 1a daria NULL (não false)
@@ -33,7 +33,7 @@ where
   order_total is null
   or subtotal is null
   or tax_paid is null;
--- resultado: ___ (preencher; esperado 0)
+-- resultado: 0
 
 -- Conclusão: com 1a = 0 e 1b = 0, order_total é o valor total do pedido
 -- (subtotal + imposto), e é a coluna usada abaixo.
