@@ -51,9 +51,13 @@ select
   min(ordered_at) as first_order,
   max(ordered_at) as last_order
 from `jaffle_shop_raw.raw_orders`;
--- resultado: ___ (preencher após rodar)
---   total_orders: ___ | total_revenue_usd: ___
---   first_order: ___  | last_order: ___
+-- resultado:
+--   total_orders | total_revenue_usd | first_order         | last_order
+--   61948        | 671425.37         | 2024-09-01 07:01 UTC | 2025-08-31 18:46 UTC
+-- validação: pedidos (61948) e receita (671425.37) batem com a soma
+-- dos 12 meses da query 1.
+-- período: do primeiro dia de setembro de 2024 ao último dia de agosto
+-- de 2025, então os 12 meses são completos, inclusive o primeiro e o último.
 
 
 -- ============================================================
@@ -67,8 +71,9 @@ from `jaffle_shop_raw.raw_orders`;
 --   quebra por loja.
 -- - Ticket médio mensal (receita / pedidos) fica entre ~US$ 10 e ~12:
 --   o crescimento vem de VOLUME de pedidos, não de ticket maior.
--- - Agosto de 2025 é o maior mês, então o último mês não parece
---   incompleto (confirmar com last_order na query 2).
+-- - Primeiro e último mês são completos (query 2: primeiro pedido em
+--   01/09/2024, último em 31/08/2025). Setembro de 2024 é pequeno por
+--   ser o início da operação, não por falta de dados.
 
 
 -- ============================================================
